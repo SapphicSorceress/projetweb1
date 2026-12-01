@@ -2,7 +2,7 @@
 
 Site web de plusieurs pages réalisé dans le cadre du cours **C23-Web 1** (HTML et CSS).
 
-> **Sujet du site :** Les différents langages de programmation
+> **Sujet du site :** Les différents langages de programmation <br>
 > **Site déployé :** _lien GitHub Pages à ajouter_
 
 ## Objectif
@@ -12,7 +12,7 @@ Mettre en pratique les notions vues pendant la session en créant un site d'**au
 ## Structure du projet
 
 ```
-ProjetFinal/
+projetweb1/
 ├── index.html
 ├── pages/
 ├── css/
