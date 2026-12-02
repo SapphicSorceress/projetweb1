@@ -13,24 +13,27 @@
 }
 
 html {
-    font-size: 2vh;
+    font-size: 18px;
     background-color: var(--first-color);
     font-family:"IBM Plex Mono";
+    transition: all 500ms;
 }
 
 header {
     background-color: var(--fourth-color);
-    border-bottom: 10px solid var(--second-color);
+    border-bottom: 0.55rem solid var(--second-color);
     display: flex;
     justify-content: space-between;
     align-items: center;
+    width: 100%;
     font-size: 1.2em;
-    transition: all 250ms;
+    overflow-x: hidden;
+    
 }
 
 #title-container {
-    margin: 25px;
-    padding: 25px;
+    margin: 1.4rem;
+    padding: 1.4rem;
 }
 
 #main-title {
@@ -38,11 +41,11 @@ header {
     color: var(--second-color);
     display: inline-block;
     overflow: hidden;
-    border-right: .15em solid var(--fifth-color);
+    border-right: 0.15em solid var(--fifth-color);
     white-space: nowrap;
     letter-spacing: 0.10em;
-    padding: 10px;
-    text-shadow: 3px 3px var(--first-color);
+    padding: 0.55rem;
+    text-shadow: 0.17rem 0.17rem var(--first-color);
     animation: typing 1.5s steps(var(--titlechar), end), blink-cursor 0.75s step-end infinite;
 }
 
@@ -58,43 +61,66 @@ header {
 
 nav {
     background-color: var(--third-color);
-    border: 10px solid var(--second-color);
-    border-radius: 10px;
-    margin: 25px;
-    padding: 25px;
-    letter-spacing: 0.10em;
-    box-shadow: 3px 3px var(--first-color);
+    border: 0.55rem solid var(--second-color);
+    border-radius: 0.55rem;
+    margin: 2.8rem;
+    padding: 1.1rem;
+    letter-spacing: 0.2em;
+    box-shadow: 0.17rem 0.17rem var(--first-color);
+    animation: slide-in-x 1s;
+    overflow-x: hidden;
 
     a {
         list-style: none;
         text-decoration: none;
         font-size: 1.1rem;
         color: var(--first-color);
-        margin-left: 30px;
-        margin-right: 30px;
+        margin-left: 1.7rem;
+        margin-right: 1.7rem;
 
         &:hover {
             font-weight: 600;
-            border-bottom: 3px dashed var(--second-color);
+            border-bottom: 0.17rem dashed var(--second-color);
         }
     }
+}
+
+@keyframes slide-in-x {
+    from {
+        transform: translateX(20rem);
+    }
+    to {
+        transform: translateX(0);
+    }    
+}
+
+@keyframes slide-in-y {
+    from {
+        transform: translateY(80rem);
+    }
+    to {
+        transform: translateY(0);
+    }    
 }
 
 #hero-section {
     height: fit-content;
     background-color: var(--fifth-color);
-    padding: 50px;
-    margin: 50px;
-    border: 10px dashed var(--second-color);
-    border-radius: 10px;
+    padding: 2.8rem;
+    margin: 2.8rem;
+    border: 0.55rem dashed var(--second-color);
+    border-radius: 0.55rem;
     text-align: center;
     display: flex;
     flex-direction: column;
     align-items: center;
+    animation: slide-in-y 1s;
 
     h2 {
         text-align: center;
-        color: var(--second-color)
+        color: var(--second-color);
+        border-bottom: 0.3rem solid var(--third-color);
+        margin-bottom: 0.55rem;
     }
 
     
@@ -107,11 +133,11 @@ nav {
 
     p {
         background-color: var(--fourth-color);
-        border: 5px solid var(--second-color);
-        border-radius: 10px;
-        padding: 20px;
-        margin: 20px;
-        color: var(--first-color);
+        border: 0.3rem solid var(--second-color);
+        border-radius: 0.55rem;
+        padding: 1.10rem;
+        margin: 1.10rem;
+        color: var(--second-color);
         font-weight: 500;
     }
     
@@ -121,11 +147,11 @@ nav {
         color: var(--second-color);
         text-align: center;
         width: fit-content;
-        border: 5px solid var(--second-color);
-        border-radius: 10px;
-        padding: 20px;
+        border: 0.3rem solid var(--second-color);
+        border-radius: 0.55rem;
+        padding: 1.10rem;
         animation: breathing 1.5s alternate-reverse infinite;
-        box-shadow: 0px 3px var(--first-color);
+        box-shadow: 0.17rem 0.17rem var(--first-color);
 
         &:hover {
             background-color: var(--second-color);
@@ -138,4 +164,34 @@ nav {
 @keyframes breathing {
     from { transform: scale(100%); }
     to { transform: scale(110%); }    
+}
+
+#main-content {
+    background-color: var(--third-color);
+    margin: 2.8rem;
+    padding: 2.8rem;
+    border: 0.55rem solid var(--fourth-color);
+    border-radius: 0.55rem;
+    display: grid;
+    grid-template-columns: 2fr 2fr;
+    gap: 2.8rem;
+
+    p {
+        text-align: justify;
+        color: var(--first-color);
+    }
+}
+
+.fade-in {
+    animation: slide-in-y 2s;
+}
+
+footer {
+    margin-bottom: 2.8rem;
+
+    p {
+        font-size: 0.8rem;
+        color: var(--second-color);
+        text-align: center;
+    }
 }
