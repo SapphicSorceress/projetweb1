@@ -26,14 +26,13 @@ header {
     justify-content: space-between;
     align-items: center;
     width: 100%;
-    font-size: 1.2em;
     overflow-x: hidden;
     
 }
 
 #title-container {
-    margin: 1.4rem;
-    padding: 1.4rem;
+    margin: 1rem;
+    padding: 1rem;
 }
 
 #main-title {
@@ -45,6 +44,7 @@ header {
     white-space: nowrap;
     letter-spacing: 0.10em;
     padding: 0.55rem;
+    font-size: 3rem;
     text-shadow: 0.17rem 0.17rem var(--first-color);
     animation: typing 1.5s steps(var(--titlechar), end), blink-cursor 0.75s step-end infinite;
 }
@@ -115,15 +115,14 @@ nav {
     flex-direction: column;
     align-items: center;
     animation: slide-in-y 1s;
+    font-size: 1.2rem;
 
     h2 {
         text-align: center;
         color: var(--second-color);
         border-bottom: 0.3rem solid var(--third-color);
         margin-bottom: 0.55rem;
-    }
-
-    
+    }    
 }
 
 #hero-container {
@@ -138,7 +137,6 @@ nav {
         padding: 1.10rem;
         margin: 1.10rem;
         color: var(--second-color);
-        font-weight: 500;
     }
     
     a {
@@ -167,18 +165,71 @@ nav {
 }
 
 #main-content {
-    background-color: var(--third-color);
-    margin: 2.8rem;
+    color: var(--second-color);
+    margin-left: 10rem;
+    margin-right: 10rem;
+    text-align: justify;
+
+    h2 {
+        font-size: 3rem;
+        margin-bottom: 2rem;
+        border-bottom: 0.55rem solid var(--second-color);
+    }
+
+    .titre1 {
+        text-align: left;
+    }
+
+    .titre2 {        
+        text-align: right;
+        margin-top: 2rem;
+    }
+
+    .titre3 {        
+        text-align: left;
+        margin-top: 2rem;
+    }
+
+    p {
+        line-height: 2rem;
+    }
+}
+
+#end-content {
+    background-color: var(--fourth-color);
+    margin: 2.8rem auto;
     padding: 2.8rem;
-    border: 0.55rem solid var(--fourth-color);
+    border: 0.55rem solid var(--third-color);
     border-radius: 0.55rem;
+    text-align: center;
+    max-width: 50rem;
+
+    h2 {
+        color: var(--first-color);
+    }
+}
+
+#button-grid {
+    margin-top: 1.8rem;
     display: grid;
     grid-template-columns: 2fr 2fr;
     gap: 2.8rem;
 
-    p {
-        text-align: justify;
-        color: var(--first-color);
+    a {
+        text-decoration: none;
+        color: var(--second-color);
+        background-color: var(--first-color);
+        padding: 1.1rem;
+        border: 0.28rem solid var(--second-color);
+        border-radius: 0.55rem;
+        box-shadow: 0.17rem 0.17rem var(--first-color);
+        font-size: 1.5rem;
+
+        &:hover {
+            background-color: var(--second-color);
+            color: var(--first-color);
+            font-weight: 600;
+        }
     }
 }
 
