@@ -16,7 +16,7 @@ html {
     font-size: 18px;
     background-color: var(--first-color);
     font-family:"IBM Plex Mono";
-    transition: all 500ms;
+    transition: all 250ms;
 }
 
 header {
@@ -65,8 +65,8 @@ nav {
     border-radius: 0.55rem;
     margin: 2.8rem;
     padding: 1.1rem;
-    letter-spacing: 0.2em;
-    box-shadow: 0.17rem 0.17rem var(--first-color);
+    letter-spacing: 0.3em;
+    box-shadow: 0.3rem 0.3rem var(--first-color);
     animation: slide-in-x 1s;
     overflow-x: hidden;
 
@@ -87,7 +87,7 @@ nav {
 
 @keyframes slide-in-x {
     from {
-        transform: translateX(20rem);
+        transform: translateX(50rem);
     }
     to {
         transform: translateX(0);
@@ -108,7 +108,7 @@ nav {
     background-color: var(--fifth-color);
     padding: 2.8rem;
     margin: 2.8rem;
-    border: 0.55rem dashed var(--second-color);
+    border: 0.55rem solid var(--second-color);
     border-radius: 0.55rem;
     text-align: center;
     display: flex;
@@ -116,12 +116,13 @@ nav {
     align-items: center;
     animation: slide-in-y 1s;
     font-size: 1.2rem;
+    box-shadow: 0.4rem 0.4rem var(--fourth-color);
 
     h2 {
         text-align: center;
         color: var(--second-color);
         border-bottom: 0.3rem solid var(--third-color);
-        margin-bottom: 0.55rem;
+        margin-bottom: 0.55rem;        
     }    
 }
 
@@ -149,7 +150,7 @@ nav {
         border-radius: 0.55rem;
         padding: 1.10rem;
         animation: breathing 1.5s alternate-reverse infinite;
-        box-shadow: 0.17rem 0.17rem var(--first-color);
+        box-shadow: 0.3rem 0.3rem var(--first-color);
 
         &:hover {
             background-color: var(--second-color);
@@ -169,6 +170,8 @@ nav {
     margin-left: 10rem;
     margin-right: 10rem;
     text-align: justify;
+    margin-top: 4rem;
+    margin-bottom: 4rem;
 
     h2 {
         font-size: 3rem;
@@ -197,23 +200,31 @@ nav {
 
 #end-content {
     background-color: var(--fourth-color);
-    margin: 2.8rem auto;
+    margin: 4rem auto;
     padding: 2.8rem;
-    border: 0.55rem solid var(--third-color);
+    border: 0.55rem solid var(--second-color);
     border-radius: 0.55rem;
     text-align: center;
-    max-width: 50rem;
+    width: fit-content;
+    min-width: 40%;
+    box-shadow: 0.4rem 0.4rem var(--fifth-color);
 
     h2 {
         color: var(--first-color);
+        width: fit-content;
+        margin: 0 auto;
+        border-bottom: 0.3rem solid var(--third-color);
     }
 }
 
 #button-grid {
     margin-top: 1.8rem;
     display: grid;
-    grid-template-columns: 2fr 2fr;
-    gap: 2.8rem;
+    grid-template-columns: 2fr 2fr 2fr 2fr;
+    gap: 1.7rem;
+    max-width: 100%;
+    margin: 0 auto;
+    margin-top: 1.7rem;
 
     a {
         text-decoration: none;
@@ -222,8 +233,8 @@ nav {
         padding: 1.1rem;
         border: 0.28rem solid var(--second-color);
         border-radius: 0.55rem;
-        box-shadow: 0.17rem 0.17rem var(--first-color);
-        font-size: 1.5rem;
+        box-shadow: 0.3rem 0.3rem var(--first-color);
+        font-size: 1.3rem;
 
         &:hover {
             background-color: var(--second-color);
@@ -237,6 +248,37 @@ nav {
     animation: slide-in-y 2s;
 }
 
+#return-to-top {
+    text-align: center;
+    margin: 4rem;
+
+    a {
+        text-decoration: none;
+        color: var(--second-color);
+        background-color: var(--fifth-color);
+        padding: 1.1rem;
+        border: 0.28rem solid var(--second-color);
+        border-radius: 0.55rem;
+        box-shadow: 0.3rem 0.3rem var(--fourth-color);
+        font-size: 1rem;
+        font-weight: 600;
+
+        &:hover {
+            background-color: var(--second-color);
+            color: var(--first-color);
+            font-weight: 600;
+        }
+    }
+}
+
+.line {
+    display: inline-block;
+    width: calc(50% - 9rem);
+    height: 0.55rem;
+    background-color: var(--second-color);
+    margin: 0 1rem;
+}
+
 footer {
     margin-bottom: 2.8rem;
 
@@ -244,5 +286,6 @@ footer {
         font-size: 0.8rem;
         color: var(--second-color);
         text-align: center;
+        letter-spacing: 0.2rem;
     }
 }
