@@ -149,6 +149,7 @@ nav {
         border: 0.3rem solid var(--second-color);
         border-radius: 0.55rem;
         padding: 1.10rem;
+        letter-spacing: 0.3rem;
         animation: breathing 1.5s alternate-reverse infinite;
         box-shadow: 0.3rem 0.3rem var(--first-color);
 
