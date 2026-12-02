@@ -32,7 +32,7 @@ projetweb1/
 - **Éléments HTML :** listes ordonnée et non ordonnée, table de plusieurs rangées et colonnes, hyperliens variés.
 - **CSS :** couleurs dans des variables, au moins un `calc()`, balise `meta description` sur chaque page.
 
-## Gestion de version et déploiement
+## Notice IA
 
-- Dépôt GitHub **privé**, avec commits et pushs réguliers accompagnés de messages clairs.
-- Déploiement sur **GitHub Pages** (selon les instructions de l'enseignant).
+- Utilisation de Claude pour la génération des exigences du README.
+- Utilisation de Claude pour la génération de quelques textes sur la page principale.
