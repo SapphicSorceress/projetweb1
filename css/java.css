@@ -63,7 +63,7 @@ nav {
         background-color: var(--fifth-color);
 
         &:hover {
-            background-color: var(--third-color);
+            background-color: var(--sixth-color);
             color: var(--fifth-color);
         }
     }    
@@ -142,7 +142,8 @@ nav {
         grid-column-end: 4;
 
         &:hover {
-            background-color: var(--fourth-color);
+            background-color: var(--sixth-color);
+            color: var(--fifth-color);
         }
     }
 }
