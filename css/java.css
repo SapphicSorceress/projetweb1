@@ -107,7 +107,7 @@ nav {
 }
 
 #main-content {
-    padding: 2rem;
+    padding: 3rem;
     display: grid;
     grid-template-columns: 1fr 1fr 1fr;
     gap: 3rem;    
@@ -116,8 +116,8 @@ nav {
         font-size: 3rem;
         background-color: var(--fifth-color);
         color: var(--third-color);
-        padding: 0.3rem;
         text-align: center;
+        padding-top: 0.55rem;
     }
 
     p {
