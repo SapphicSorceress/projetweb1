@@ -80,7 +80,7 @@ nav {
 }
 
 #aside {
-    border-right: 0.55rem solid var(--third-color);
+    border-right: 0.3rem solid var(--third-color);
     padding: 1rem;
     font-size: 1rem;
     min-width: 10vw;
@@ -139,7 +139,7 @@ nav {
 }
 
 footer {
-    border-top: 0.55rem solid var(--third-color);
+    border-top: 0.3rem solid var(--third-color);
     text-align: center;
 
     p {
