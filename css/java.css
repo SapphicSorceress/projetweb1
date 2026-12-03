@@ -1,0 +1,207 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+:root {
+  --first-color: #04151f;
+  --second-color: #183a37;
+  --third-color: #efd6ac;
+  --fourth-color: #c44900;
+  --fifth-color: #432534;
+  --sixth-color: #f0cb8a;
+}
+
+html {
+    background-color: var(--fourth-color);
+    font-family: "Quattrocento Sans", sans-serif;
+    transition: all 250ms;
+}
+
+header {
+    background-color: var(--second-color);
+    display: flex;
+    justify-content: space-between;
+    padding: 2rem;
+}
+
+#main-title {
+    --titlechar: 36;
+    color: var(--third-color);
+    display: inline-block;
+    overflow: hidden;
+    border-right: 0.15em solid var(--fourth-color);
+    white-space: nowrap;
+    font-size: 3rem;
+    animation: typing 2s steps(var(--titlechar), end), blink-cursor 0.75s step-end infinite;
+}
+
+@keyframes typing {
+    from { width: 0 }
+    to { width: 100% }
+}
+
+@keyframes blink-cursor {
+    from, to { border-color: transparent }
+    50% { border-color: var(--fourth-color) }
+}
+
+nav {
+    display: flex;
+    gap: 3rem;
+    align-items: center;
+    animation: slide-in-x 1s;
+    overflow-x: hidden;
+
+    a {
+        text-decoration: none;
+        color: var(--third-color);
+        font-size: 1.4rem;
+        border: 0.28rem solid var(--fourth-color);
+        padding: 0.55rem;
+        background-color: var(--fifth-color);
+
+        &:hover {
+            background-color: var(--third-color);
+            color: var(--fifth-color);
+        }
+    }    
+}
+
+#hero-container {
+    width: 100%;
+    height: 50vh;
+    overflow:hidden;
+    position: relative;
+    border-top: 5px solid var(--third-color);
+    border-bottom: 5px solid var(--third-color);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    img {
+        position: absolute;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        opacity: 0.7;
+        z-index: -1;
+    }
+
+    h2 {
+        font-size: clamp(3rem, 20vw, 12rem);
+        color: var(--third-color);
+        text-shadow: 0.3rem 0.3rem var(--second-color);
+        
+    }
+}
+
+#main-container {
+    background-color: var(--third-color);
+    width: 90%;
+    height: fit-content;
+    margin: 0 auto;
+}
+
+#main-content {
+    padding: 2rem;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 3rem;    
+
+    h3 {
+        font-size: 3rem;
+        background-color: var(--fifth-color);
+        color: var(--third-color);
+        padding: 0.3rem;
+        text-align: center;
+    }
+
+    p {
+        color: var(--first-color);
+        font-size: 1.5rem;
+        text-align: justify;
+        padding: 0.8rem;
+        border: 0.55rem solid var(--fifth-color);
+        background-color: var(--sixth-color);
+    }
+
+    a {
+        text-decoration: none;
+        background-color: var(--fifth-color);
+        width: fit-content;
+        text-align: center;
+        margin: 0 auto;
+        padding: 0.55rem;
+        color: var(--third-color);
+        border: 0.28rem solid var(--fourth-color);
+        grid-column-start: 1;
+        grid-column-end: 4;
+
+        &:hover {
+            background-color: var(--fourth-color);
+        }
+    }
+}
+
+#article1 {
+    animation: slide-in-y 1s;
+}
+
+#article2 {
+    animation: slide-in-y 1.5s;
+}
+
+#article3 {
+    animation: slide-in-y 2s;
+}
+
+#article4 {
+    animation: slide-in-y 2.5s;
+}
+
+#article5 {
+    animation: slide-in-y 3s;
+}
+
+#article6 {
+    animation: slide-in-y 3.5s;
+}
+
+#return-button {
+    animation: slide-in-y 4s;
+}
+
+@keyframes slide-in-y {
+    from {
+        transform: translateY(50rem);
+    }
+    to {
+        transform: translateY(0);
+    }    
+}
+
+@keyframes slide-in-x {
+    from {
+        transform: translateX(50rem);
+    }
+    to {
+        transform: translateX(0);
+    }    
+}
+
+
+footer {
+    border-top: 5px solid var(--third-color);
+    background-color: var(--second-color);
+    padding: 2rem;
+    text-align: center;
+    animation: slide-in-y 5s;
+
+    p {
+        color: var(--third-color);
+    }
+}
