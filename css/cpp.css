@@ -28,6 +28,7 @@ html {
     color: var(--fifth-color);
     text-align: left;
     padding: 1rem;
+    cursor: default;
 }
 
 #main-title {
@@ -36,7 +37,7 @@ html {
     overflow: hidden;
     border-right: 0.15em solid var(--fifth-color);
     white-space: nowrap;
-    padding: 1rem;
+    cursor: default;
     animation: typing 1.5s steps(var(--titlechar), end), blink-cursor 0.75s step-end infinite;
 }
 
@@ -44,6 +45,7 @@ html {
     height: 0.5rem;
     width: fit-content;
     margin: 0 0;
+    padding: 1rem;
 }
 
 @keyframes typing {

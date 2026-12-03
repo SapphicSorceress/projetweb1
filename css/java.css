@@ -29,11 +29,11 @@ header {
 #main-title {
     --titlechar: 36;
     color: var(--third-color);
-    display: inline-block;
     overflow: hidden;
     border-right: 0.15em solid var(--fourth-color);
     white-space: nowrap;
-    font-size: 3rem;
+    font-size: 2.5rem;
+    font-family: monospace;
     animation: typing 2s steps(var(--titlechar), end), blink-cursor 0.75s step-end infinite;
 }
 
@@ -61,6 +61,7 @@ nav {
         border: 0.28rem solid var(--fourth-color);
         padding: 0.55rem;
         background-color: var(--fifth-color);
+        border-radius: 0.3rem;
 
         &:hover {
             background-color: var(--sixth-color);
@@ -118,6 +119,7 @@ nav {
         color: var(--third-color);
         text-align: center;
         padding-top: 0.55rem;
+        border-radius: 0.55rem;
     }
 
     p {
@@ -125,8 +127,8 @@ nav {
         font-size: 1.5rem;
         text-align: justify;
         padding: 0.8rem;
-        border: 0.55rem solid var(--fifth-color);
         background-color: var(--sixth-color);
+        border-radius: 0.55rem;
     }
 
     a {

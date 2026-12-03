@@ -38,13 +38,12 @@ header {
 #main-title {
     --titlechar: 16;
     color: var(--second-color);
-    display: inline-block;
     overflow: hidden;
     border-right: 0.15em solid var(--fifth-color);
     white-space: nowrap;
     letter-spacing: 0.10em;
-    padding: 0.55rem;
     font-size: 3rem;
+    cursor: default;
     text-shadow: 0.17rem 0.17rem var(--first-color);
     animation: typing 1.5s steps(var(--titlechar), end), blink-cursor 0.75s step-end infinite;
 }
