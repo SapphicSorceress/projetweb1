@@ -53,6 +53,7 @@ nav {
     align-items: center;
     animation: slide-in-x 1s;
     overflow-x: hidden;
+    font-family: monospace;
 
     a {
         text-decoration: none;
@@ -103,7 +104,6 @@ nav {
 #main-container {
     background-color: var(--third-color);
     width: 90%;
-    height: fit-content;
     margin: 0 auto;
 }
 
@@ -118,7 +118,7 @@ nav {
         background-color: var(--fifth-color);
         color: var(--third-color);
         text-align: center;
-        padding-top: 0.55rem;
+        padding: 0.55rem;
         border-radius: 0.55rem;
     }
 
@@ -155,27 +155,27 @@ nav {
 }
 
 #article2 {
-    animation: slide-in-y 1.5s;
+    animation: slide-in-y 1.25s;
 }
 
 #article3 {
-    animation: slide-in-y 2s;
+    animation: slide-in-y 1.5s;
 }
 
 #article4 {
-    animation: slide-in-y 2.5s;
+    animation: slide-in-y 1.75s;
 }
 
 #article5 {
-    animation: slide-in-y 3s;
+    animation: slide-in-y 2s;
 }
 
 #article6 {
-    animation: slide-in-y 3.5s;
+    animation: slide-in-y 2.25s;
 }
 
 #return-button {
-    animation: slide-in-y 4s;
+    animation: slide-in-y 2.5s;
 }
 
 @keyframes slide-in-y {
@@ -201,7 +201,7 @@ footer {
     background-color: var(--second-color);
     padding: 2rem;
     text-align: center;
-    animation: slide-in-y 5s;
+    animation: slide-in-y 2.75s;
 
     p {
         color: var(--third-color);
