@@ -32,7 +32,7 @@ html {
 }
 
 header {
-    background-color: var(--fourth-color);
+    background-color: var(--third-color);
     display: flex;
     justify-content: space-between;
     align-items: center;  
@@ -49,6 +49,7 @@ header {
     border-right: 0.15em solid var(--fifth-color);
     white-space: nowrap;
     cursor: default;
+    letter-spacing: 0.3rem;
     animation: typing 1.5s steps(var(--titlechar), end), blink-cursor 0.75s step-end infinite;
 }
 
@@ -70,10 +71,12 @@ nav {
         text-decoration: none;
         color: var(--fifth-color);
         font-size: 1.2rem;
+        padding: 1rem;
 
         &:hover {
             color: var(--first-color);
             background-color: var(--fifth-color);
+            border-radius: 1rem;
         }
     }    
 }
@@ -87,7 +90,7 @@ nav {
     border-radius: 1rem;
     margin: 1rem;
     box-shadow: 0.15rem 0rem 1rem var(--third-color);
-    animation: pop-in 2s forwards;
+    animation: pop-in 1.5s;
 }
 
 #hero-container {
@@ -106,6 +109,7 @@ nav {
         font-size: clamp(3rem, 20vw, 12rem);
         color: var(--first-color);
         text-shadow: 0.3rem 0.3rem 0.3rem var(--fourth-color);
+        letter-spacing: 0.3rem;
     }
 
     img {
@@ -127,6 +131,11 @@ nav {
         border-radius: 1rem;
         text-decoration: 1rem;
         box-shadow: 0.15rem 0rem 1rem var(--third-color);
+
+        &:hover {
+            background-color: var(--third-color);
+            color: var(--fifth-color);
+        }
     }
 }
 
