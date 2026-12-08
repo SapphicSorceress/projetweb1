@@ -154,6 +154,7 @@ nav {
     padding: 1rem;
     border-radius: 1rem;
     box-shadow: 0.15rem 0rem 1rem var(--third-color);
+    animation: slide-in-y 2s;
 
     h2 {
         text-align: center;
@@ -161,6 +162,15 @@ nav {
         font-size: 2rem;
         margin-bottom: 1rem;
     }
+}
+
+@keyframes slide-in-y {
+    from {
+        transform: translateY(50rem);
+    }
+    to {
+        transform: translateY(0);
+    }    
 }
 
 #usages-container {
