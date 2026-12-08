@@ -31,6 +31,12 @@ html {
     font-family:"Flux Regular", sans-serif;
 }
 
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
 header {
     background-color: var(--third-color);
     display: flex;
@@ -143,6 +149,37 @@ nav {
     }
 }
 
+#usages {
+    margin: 1rem;
+    padding: 1rem;
+    border-radius: 1rem;
+    box-shadow: 0.15rem 0rem 1rem var(--third-color);
+
+    h2 {
+        text-align: center;
+        color: var(--first-color);
+        font-size: 2rem;
+        margin-bottom: 1rem;
+    }
+}
+
+#usages-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+
+    div {
+        flex: 1 1 15rem;
+        padding: 2rem;
+        border: 0.15rem solid var(--fourth-color);
+        background-color: var(--third-color);
+        text-align: center;
+        font-size: 1.5rem;
+        color: var(--second-color);
+        border-radius: 1rem;
+    }
+}
+
 .line {
     display: inline-block;
     width: 80%;
@@ -153,9 +190,7 @@ nav {
 
 footer {
     background-color: var(--sixth-color);
-    position: fixed;
-    bottom: 0;
     padding: 1rem;
-    width: 100%;
+    margin-top: auto;
     text-align: justify;
 }
