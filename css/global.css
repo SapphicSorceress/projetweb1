@@ -30,13 +30,12 @@ header {
     justify-content: space-between;
     align-items: center;
     width: 100%;
-    overflow-x: hidden;
-    
+    overflow-x: hidden;    
 }
 
 #title-container {
-    margin: 1rem;
-    padding: 1rem;
+    margin: clamp(0.25rem, 1vw, 1rem);
+    padding: clamp(0.25rem, 1vw, 1rem);
 }
 
 #main-title {
@@ -46,7 +45,7 @@ header {
     border-right: 0.15em solid var(--fifth-color);
     white-space: nowrap;
     letter-spacing: 0.10em;
-    font-size: 3rem;
+    font-size: clamp(1.5rem, 4vw, 3rem);
     cursor: default;
     text-shadow: 0.17rem 0.17rem var(--first-color);
     animation: typing 1.5s steps(var(--titlechar), end), blink-cursor 0.75s step-end infinite;
@@ -66,20 +65,21 @@ nav {
     background-color: var(--third-color);
     border: 0.55rem solid var(--second-color);
     border-radius: 0.55rem;
-    margin: 2.8rem;
-    padding: 1.1rem;
+    margin: clamp(0.5rem, 3vw, 2.8rem);
+    padding: clamp(0.5rem, 1.5vw, 1.1rem);
     letter-spacing: 0.3em;
     box-shadow: 0.3rem 0.3rem var(--first-color);
     animation: slide-in-x 1s;
     overflow-x: hidden;
+    white-space: nowrap;
 
     a {
         list-style: none;
         text-decoration: none;
-        font-size: 1.1rem;
+        font-size: clamp(0.5rem, 2.8vw, 1.1rem);
         color: var(--first-color);
-        margin-left: 1.7rem;
-        margin-right: 1.7rem;
+        margin-left: clamp(0.4rem, 1.2vw, 1.7rem);
+        margin-right: clamp(0.4rem, 1.2vw, 1.7rem);
 
         &:hover {
             font-weight: 600;
@@ -109,8 +109,8 @@ nav {
 #hero-section {
     height: fit-content;
     background-color: var(--fifth-color);
-    padding: 2.8rem;
-    margin: 2.8rem;
+    margin: clamp(0.75rem, 3vw, 2.8rem);
+    padding: clamp(1rem, 3vw, 2.8rem);
     border: 0.55rem solid var(--second-color);
     border-radius: 0.55rem;
     text-align: center;
@@ -171,14 +171,14 @@ nav {
 
 #main-content {
     color: var(--second-color);
-    margin-left: 10rem;
-    margin-right: 10rem;
+    margin-left: clamp(1rem, 8vw, 10rem);
+    margin-right: clamp(1rem, 8vw, 10rem);
     text-align: justify;
     margin-top: 4rem;
     margin-bottom: 4rem;
 
     h2 {
-        font-size: 3rem;
+        font-size: clamp(1.5rem, 4vw, 3rem);
         margin-bottom: 2rem;
         border-bottom: 0.55rem solid var(--second-color);
     }
@@ -205,7 +205,7 @@ nav {
 #end-content {
     background-color: var(--fourth-color);
     margin: 4rem auto;
-    padding: 2.8rem;
+    padding: clamp(1rem, 3vw, 2.8rem);
     border: 0.55rem solid var(--second-color);
     border-radius: 0.55rem;
     text-align: center;
@@ -292,4 +292,17 @@ footer {
         text-align: center;
         letter-spacing: 0.2rem;
     }
+}
+
+@media (max-width: 767px) {
+    #main-title { font-size: 2rem; }
+    #main-content { margin-left: 1.5rem; margin-right: 1.5rem; }
+    #hero-section { display: none; }
+    #button-grid { grid-template-columns: 1fr 1fr; }
+    header { flex-direction: column; }
+}
+
+@media (min-width: 768px) and (max-width: 1199px) {
+    #main-content { margin-left: 5rem; margin-right: 5rem; }
+    #button-grid { grid-template-columns: repeat(4, 1fr); }
 }
