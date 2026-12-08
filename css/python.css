@@ -19,14 +19,16 @@
 
 @font-face {
     font-family: "Flux Regular";
-    src: url("../fonts/Flux-Regular.otf");
+    src: url("../fonts/Flux Regular.otf") format("opentype");
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
 }
 
 html {
     font-size: 18px;
     background-color: var(--second-color);
     font-family:"Flux Regular", sans-serif;
-    transition: all 250ms;
 }
 
 header {
@@ -76,10 +78,16 @@ nav {
     }    
 }
 
+@keyframes pop-in {
+    from { scale: 0; }
+    to { scale: 1; }
+}
+
 #hero-section {
     border-radius: 1rem;
     margin: 1rem;
-    box-shadow: 0.15rem 0rem 1rem var(--third-color);    
+    box-shadow: 0.15rem 0rem 1rem var(--third-color);
+    animation: pop-in 2s forwards;
 }
 
 #hero-container {
@@ -89,8 +97,10 @@ nav {
     position: relative;
 
     display: flex;
+    flex-direction: column;
     justify-content: center;
     align-items: center;
+    gap: 2rem;
 
     h2 {
         font-size: clamp(3rem, 20vw, 12rem);
@@ -108,6 +118,24 @@ nav {
         z-index: -1;
         border-radius: 1rem;
     }
+
+    a {
+        background-color: var(--fifth-color);
+        color: var(--third-color);
+        font-size: 1.5rem;
+        padding: 1rem;
+        border-radius: 1rem;
+        text-decoration: 1rem;
+        box-shadow: 0.15rem 0rem 1rem var(--third-color);
+    }
+}
+
+.line {
+    display: inline-block;
+    width: 80%;
+    height: 0.55rem;
+    background-color: var(--fourth-color);
+    margin: 0 1rem;
 }
 
 footer {

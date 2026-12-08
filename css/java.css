@@ -37,7 +37,6 @@ header {
     border-right: 0.15em solid var(--fourth-color);
     white-space: nowrap;
     font-size: 2.5rem;
-    font-family: monospace;
     animation: typing 2s steps(var(--titlechar), end), blink-cursor 0.75s step-end infinite;
 }
 
@@ -57,7 +56,6 @@ nav {
     align-items: center;
     animation: slide-in-x 1s;
     overflow-x: hidden;
-    font-family: monospace;
 
     a {
         text-decoration: none;
@@ -100,8 +98,7 @@ nav {
     h2 {
         font-size: clamp(3rem, 20vw, 12rem);
         color: var(--third-color);
-        text-shadow: 0.3rem 0.3rem var(--second-color);
-        
+        text-shadow: 0.3rem 0.3rem var(--second-color);        
     }
 }
 
