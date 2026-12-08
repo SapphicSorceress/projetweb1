@@ -24,6 +24,7 @@ html {
 
 #hero-section {
     img {
+        margin-top: 1rem;
         max-width: 30%;
     }
 }
