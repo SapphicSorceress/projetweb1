@@ -9,17 +9,6 @@ Site web de plusieurs pages réalisé dans le cadre du cours **C23-Web 1** (HTML
 
 Mettre en pratique les notions vues pendant la session en créant un site d'**au moins 5 pages**, avec un sujet, un contenu et un design choisis librement, tout en respectant les exigences du cours.
 
-## Structure du projet
-
-```
-projetweb1/
-├── index.html
-├── pages/
-├── css/
-├── images/
-└── README.md
-```
-
 ## Exigences principales
 
 - **Sémantique et bonnes pratiques :** balises sémantiques, code indenté, CSS 100 % externe, documents validés par le validateur W3C (HTML et CSS).
