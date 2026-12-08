@@ -38,7 +38,7 @@ header {
     align-items: center;  
     border-radius: 1rem;
     margin: 1rem;
-    padding: 2rem;
+    padding: 1rem;
     box-shadow: 0.15rem 0rem 1rem var(--third-color);
 }
 
@@ -51,6 +51,10 @@ header {
     cursor: default;
     letter-spacing: 0.3rem;
     animation: typing 1.5s steps(var(--titlechar), end), blink-cursor 0.75s step-end infinite;
+}
+
+#main-title-container {
+    padding: 1rem;
 }
 
 @keyframes typing {
