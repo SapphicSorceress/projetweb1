@@ -1,0 +1,87 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+@view-transition {
+  navigation: auto;
+}
+
+:root {
+    --first-color: #0a246a;
+    --second-color: #a6caf0;
+    --third-color: #404040;
+    --fourth-color: #c0c0c0;
+}
+
+html {
+    font-size: 18px;
+    background-image: url("../images/twinkle_space_black.gif");
+    font-family: "Tahoma", "MS Sans Serif", sans-serif;
+    transition: all 250ms;
+}
+
+#hero-section {
+    img {
+        max-width: 30%;
+    }
+}
+
+header {    
+    background: linear-gradient(90deg, var(--first-color) 0%, var(--second-color) 100%);
+    color: #ffffff;
+    border: 0.3rem solid var(--fourth-color);
+    font-weight: bold;
+    padding: 0.55rem;
+    margin: 1rem 1rem 0 1rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+#main-title {
+    --titlechar: 21;
+    overflow: hidden;
+    border-right: 0.15em solid #ffffff;
+    white-space: nowrap;
+    letter-spacing: 0.10em;
+    cursor: default;
+    animation: typing 1.5s steps(var(--titlechar), end), blink-cursor 0.75s step-end infinite;
+}
+
+@keyframes typing {
+    from { width: 0 }
+    to { width: 100% }
+}
+
+@keyframes blink-cursor {
+    from, to { border-color: transparent }
+    50% { border-color: var(--fifth-color) }
+}
+
+nav {
+    a {
+        background-color: #c0c0c0;
+        color: #000000;        
+        font-size: 0.7rem;
+        border: 2px solid;
+        border-color: #ffffff #404040 #404040 #ffffff;
+        box-shadow: inset 1px 1px 0 #dfdfdf, inset -1px -1px 0 #808080;
+        padding: 0.55rem;
+
+        &:active {
+            border-color: #404040 #ffffff #ffffff #404040;
+            box-shadow: inset 1px 1px 0 #808080;
+        }
+    }
+}
+
+#hero-section {
+    background-image: url("../images/cirrus_cloud_white.jpg");
+    margin: 0 1rem 1rem 1rem;
+    border: 0.3rem solid var(--fourth-color);
+    border-top-width: 0;
+    display: flex;
+    justify-content: center;
+}
