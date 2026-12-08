@@ -1,0 +1,108 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+:root {
+  --first-color: #1e2933;
+  --second-color: #e4e4e4;
+  --third-color: #1e415e;
+  --fourth-color: #306795;
+  --fifth-color: #ffdb66;
+  --sixth-color: #c0bfbf;
+}
+
+@font-face {
+    font-family: "Flux Regular";
+    src: url("../fonts/Flux-Regular.otf");
+}
+
+html {
+    font-size: 18px;
+    background-color: var(--second-color);
+    font-family:"Flux Regular", sans-serif;
+    transition: all 250ms;
+}
+
+header {
+    background-color: var(--fourth-color);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;  
+    border-radius: 0.55rem;
+    margin: 1rem;
+    padding: 1rem;
+    box-shadow: 0.15rem 0rem 1rem var(--third-color);
+}
+
+#main-title {
+    --titlechar: 22;
+    color: var(--fifth-color);
+    overflow: hidden;
+    border-right: 0.15em solid var(--fifth-color);
+    white-space: nowrap;
+    cursor: default;
+    animation: typing 1.5s steps(var(--titlechar), end), blink-cursor 0.75s step-end infinite;
+}
+
+@keyframes typing {
+    from { width: 0 }
+    to { width: 100% }
+}
+
+@keyframes blink-cursor {
+    from, to { border-color: transparent }
+    50% { border-color: var(--fifth-color) }
+}
+
+nav {
+    display: flex;
+    gap: 1rem;
+
+    a {
+        text-decoration: none;
+        color: var(--fifth-color);
+
+        &:hover {
+            color: var(--first-color);
+            background-color: var(--fifth-color);
+        }
+    }    
+}
+
+#hero-section {
+    background-color: var(--fifth-color);
+    border-radius: 0.55rem;
+    margin: 1rem;
+    padding: 1rem;
+    box-shadow: 0.15rem 0rem 1rem var(--third-color);
+    height: fit-content;
+    
+}
+
+#hero-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    h2 {
+        color: var(--first-color);
+        font-size: 2.5rem;
+        margin-bottom: 1rem;
+    }
+
+    p {
+        color: var(--first-color);
+        font-size: 1.2rem;
+        line-height: 1.5;
+    }
+}
+
+footer {
+    background-color: var(--sixth-color);
+    position: fixed;
+    bottom: 0;
+    padding: 1rem;
+    width: 100%;
+}
