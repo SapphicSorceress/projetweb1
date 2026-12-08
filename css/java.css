@@ -82,6 +82,7 @@ nav {
     border-bottom: 5px solid var(--third-color);
 
     display: flex;
+    flex-direction: column;
     justify-content: center;
     align-items: center;
 
@@ -98,7 +99,15 @@ nav {
     h2 {
         font-size: clamp(3rem, 20vw, 12rem);
         color: var(--third-color);
-        text-shadow: 0.3rem 0.3rem var(--second-color);        
+        text-shadow: 0.3rem 0.3rem 0.3rem var(--second-color);        
+    }
+
+    p {
+        font-size: clamp(1rem, 2vw, 3rem);
+        color: var(--third-color);
+        margin-top: 2rem;
+        font-weight: bold;
+        text-shadow: 0.2rem 0.2rem 0.3rem var(--second-color);
     }
 }
 
