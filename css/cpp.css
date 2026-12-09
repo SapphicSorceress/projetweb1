@@ -84,7 +84,7 @@ main {
     gap: clamp(1rem, 4vw, 4rem);
 }
 
-#aside {
+aside {
     border-right: 0.3rem solid var(--third-color);
     padding: 1rem;
     min-width: 10vw;
@@ -222,8 +222,8 @@ footer {
 }
 
 @media (max-width: 767px) {
-    #aside { display: none; }
-    #main-content { flex-direction: column; margin-left: 2rem; margin-right: 2rem; }
+    aside { display: none; }
+    main { flex-direction: column; margin-left: 2rem; margin-right: 2rem; }
     #article-section { 
         grid-template-columns: minmax(0, 1fr); 
         grid-auto-rows: auto;
