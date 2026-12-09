@@ -79,6 +79,7 @@ nav {
 
     a {
         text-decoration: none;
+        transition: background-color 300ms, color 300ms;
         color: var(--fifth-color);
         font-size: 1.2rem;
         padding: 1rem;
@@ -108,6 +109,7 @@ nav {
     height: 50vh;
     overflow:hidden;
     position: relative;
+    z-index: 0;
 
     display: flex;
     flex-direction: column;
@@ -140,6 +142,7 @@ nav {
         padding: 1rem;
         border-radius: 1rem;
         text-decoration: none;
+        transition: background-color 300ms, color 300ms;
         box-shadow: 0.15rem 0rem 1rem var(--third-color);
 
         &:hover {
@@ -149,59 +152,183 @@ nav {
     }
 }
 
-#usages {
+main {
+    display: flex;
+    flex-direction: column;
+    color: var(--first-color);
+    line-height: 1.5;
+    animation: slide-in-y 2s;
+}
+
+.box {
     margin: 1rem;
-    padding: 1rem;
+    padding: 1.5rem;
     border-radius: 1rem;
     box-shadow: 0.15rem 0rem 1rem var(--third-color);
-    animation: slide-in-y 2s;
 
     h2 {
         text-align: center;
-        color: var(--first-color);
         font-size: 2rem;
         margin-bottom: 1rem;
     }
 }
 
-@keyframes slide-in-y {
-    from {
-        transform: translateY(50rem);
+em {
+    font-style: italic;
+}
+
+#duo {
+    display: flex;
+    gap: 1rem;
+    margin: 0 1rem;
+    text-align: center;
+
+    .box {
+        flex: 1;
+        margin: 0;
     }
-    to {
-        transform: translateY(0);
-    }    
+}
+
+@keyframes slide-in-y {
+    from { transform: translateY(50rem); }
+    to { transform: translateY(0); }
+}
+
+#usages-container, #libs-container {
+    display: flex;
+    flex-wrap: wrap;
+
+    div {
+        padding: 1.5rem;
+        text-align: center;
+        background-color: var(--third-color);
+        color: var(--second-color);
+    }
+
+    h3 {
+        color: var(--fifth-color);
+    }
 }
 
 #usages-container {
-    display: flex;
-    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1rem;
+
+    div {
+        flex: 0 1 15rem;
+        border-radius: 1rem;
+        transition: transform 300ms;
+
+        &:hover {
+            transform: translateY(-0.5rem);
+        }
+    }
+}
+
+#libs-container {
     gap: 1rem;
 
     div {
         flex: 1 1 15rem;
-        padding: 2rem;
-        border: 0.15rem solid var(--fourth-color);
-        background-color: var(--third-color);
-        text-align: center;
-        font-size: 1.5rem;
-        color: var(--second-color);
+        border: 0.1rem solid var(--fourth-color);
         border-radius: 1rem;
     }
 }
 
+table {
+    width: 100%;
+    border-collapse: collapse;
+
+    th, td {
+        border: 0.2rem solid var(--first-color);
+        padding: 0.6rem;
+        text-align: left;
+        overflow-wrap: anywhere;
+    }
+
+    th {
+        background-color: var(--third-color);
+        color: var(--fifth-color);
+    }
+
+    td {
+        background-color: var(--fourth-color);
+        color: var(--second-color);
+    }
+}
+
+ol {
+    width: fit-content;
+    margin: 0 auto;
+    padding-left: 1.5rem;
+}
+
 .line {
-    display: inline-block;
     width: 80%;
     height: 0.55rem;
     background-color: var(--fourth-color);
-    margin: 0 1rem;
 }
 
 footer {
-    background-color: var(--sixth-color);
-    padding: 1rem;
+    display: flex;
+    gap: 1rem;
     margin-top: auto;
-    text-align: justify;
+    align-items: center;
+    padding: 1rem;
+    background-color: var(--sixth-color);
+    text-align: center;
     animation: slide-in-y 2s;
+
+    div {
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 0.3rem;
+    }
+
+    a {
+        color: var(--third-color);
+
+        &:hover {
+            text-decoration: underline overline;
+        }
+    }
+}
+
+#navigation {
+    display: flex;
+    flex-direction: row;
+    gap: 1vw;
+}
+
+@media (max-width: 1199px) {
+    header {
+        flex-direction: column;
+    }
+
+    #main-title {
+        font-size: clamp(1rem, 4.5vw, 2rem);
+    }
+}
+
+@media (min-width: 768px) and (max-width: 1199px) {
+    .box h2 {
+        font-size: 1.7rem;
+    }
+}
+
+@media (max-width: 767px) {
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    #duo, footer {
+        flex-direction: column;
+    }
+
+    #hero-container .line {
+        display: none;
+    }
 }
