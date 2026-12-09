@@ -13,6 +13,14 @@
     --second-color: #a6caf0;
     --third-color: #404040;
     --fourth-color: #c0c0c0;
+    --fifth-color: #ffc400;
+    --white: #ffffff;
+    --black: #000000;
+}
+
+@font-face {
+    font-family: "Billo";
+    src: url("../fonts/BILLO___.TTF") format("truetype");
 }
 
 html {
@@ -31,7 +39,7 @@ html {
 
 header {    
     background: linear-gradient(90deg, var(--first-color) 0%, var(--second-color) 100%);
-    color: #ffffff;
+    color: var(--white);
     border: 0.3rem solid var(--fourth-color);
     font-weight: bold;
     padding: 0.55rem;
@@ -44,7 +52,7 @@ header {
 #main-title {
     --titlechar: 21;
     overflow: hidden;
-    border-right: 0.15em solid #ffffff;
+    border-right: 0.15em solid var(--white);
     white-space: nowrap;
     letter-spacing: 0.10em;
     cursor: default;
@@ -63,17 +71,21 @@ header {
 
 nav {
     a {
-        background-color: #c0c0c0;
-        color: #000000;        
+        background-color: var(--fourth-color);
+        color: var(--black);
         font-size: 0.7rem;
         border: 2px solid;
-        border-color: #ffffff #404040 #404040 #ffffff;
-        box-shadow: inset 1px 1px 0 #dfdfdf, inset -1px -1px 0 #808080;
+        border-color: var(--white) var(--third-color) var(--third-color) var(--white);
+        box-shadow: inset 1px 1px 0 var(--second-color), inset -1px -1px 0 var(--third-color);
         padding: 0.55rem;
 
         &:active {
-            border-color: #404040 #ffffff #ffffff #404040;
-            box-shadow: inset 1px 1px 0 #808080;
+            border-color: var(--third-color) var(--white) var(--white) var(--third-color);
+            box-shadow: inset 1px 1px 0 var(--black);
+        }
+
+        &:hover {
+            color: var(--white);
         }
     }
 }
@@ -85,4 +97,32 @@ nav {
     border-top-width: 0;
     display: flex;
     justify-content: center;
+}
+
+main {
+    font-family: "Billo", sans-serif;
+    color: var(--fifth-color);
+    font-size: clamp(1rem, 2vw, 2rem);
+    margin: 2rem;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    gap: 5vw;
+
+    .content {
+        font-family: "Tahoma", "MS Sans Serif", sans-serif;
+        color: var(--white);
+        font-size: clamp(1rem, 1vw, 2rem);
+        background-image: url("../images/gritty_brick_red.jpg");
+        border: 0.3rem solid var(--fourth-color);
+        padding: 1rem;
+        
+        ul {
+            list-style-type: none;
+
+            li {
+                padding: 0.5rem;
+            }
+        }
+    }
 }
