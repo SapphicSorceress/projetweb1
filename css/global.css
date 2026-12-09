@@ -66,7 +66,6 @@ nav {
     border-radius: 0.55rem;
     margin: clamp(0.5rem, 3vw, 2.8rem);
     padding: clamp(0.5rem, 1.5vw, 1.1rem);
-    letter-spacing: 0.3em;
     box-shadow: 0.3rem 0.3rem var(--first-color);
     animation: slide-in-x 1s;
     white-space: nowrap;
@@ -118,6 +117,10 @@ nav {
     animation: slide-in-y 1s;
     font-size: 1.2rem;
     box-shadow: 0.4rem 0.4rem var(--fourth-color);
+    background-image: url("../images/Circuit-Technology-edit-online.png");
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: 0 20px;
 
     h2 {
         text-align: center;
