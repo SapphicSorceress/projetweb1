@@ -25,4 +25,4 @@ Mettre en pratique les notions vues pendant la session en créant un site d'**au
 
 - Utilisation de Claude pour la génération des exigences du README.
 - Utilisation de Claude pour la génération des textes sur la page principale.
-- Utilisation de Claude pour les textes des pages de java, cpp, python et html/css.
+- Utilisation de Claude pour les textes (contenu seulement) des pages de java, cpp, python et html/css.
