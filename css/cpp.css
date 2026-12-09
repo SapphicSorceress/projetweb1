@@ -234,7 +234,7 @@ footer {
         font-size: 0.8rem;
     }
 
-    #main-container {
+    #container {
         flex-direction: column;
         align-items: center;
     }

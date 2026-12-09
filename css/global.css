@@ -167,7 +167,7 @@ nav {
     to { transform: scale(110%); }    
 }
 
-#main-content {
+main {
     color: var(--second-color);
     margin-left: clamp(1rem, 8vw, 10rem);
     margin-right: clamp(1rem, 8vw, 10rem);
@@ -299,13 +299,13 @@ footer {
 }
 
 @media (max-width: 767px) {
-    #main-content { margin-left: 1.5rem; margin-right: 1.5rem; }
+    main { margin-left: 1.5rem; margin-right: 1.5rem; }
     #hero-section { display: none; }
     #button-grid { grid-template-columns: 1fr 1fr; }
     header { flex-direction: column; }
 }
 
 @media (min-width: 768px) and (max-width: 1199px) {
-    #main-content { margin-left: 5rem; margin-right: 5rem; }
+    main { margin-left: 5rem; margin-right: 5rem; }
     #button-grid { grid-template-columns: repeat(4, 1fr); }
 }

@@ -117,13 +117,13 @@ nav {
     }
 }
 
-#main-container {
+main {
     background-color: var(--third-color);
     width: 90%;
     margin: 0 auto;
 }
 
-#main-content {
+#main-container {
     padding: 3rem;
     display: grid;
     grid-template-columns: 1fr 1fr 1fr;
