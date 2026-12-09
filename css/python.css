@@ -139,7 +139,7 @@ nav {
         font-size: 1.5rem;
         padding: 1rem;
         border-radius: 1rem;
-        text-decoration: 1rem;
+        text-decoration: none;
         box-shadow: 0.15rem 0rem 1rem var(--third-color);
 
         &:hover {
