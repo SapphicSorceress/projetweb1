@@ -44,72 +44,27 @@
         <div id="article-section">
             <div>
                 <h2>hello, world!</h2>
-                <pre><code>
-    #include &lt;iostream&gt;
-
-        int main() {
-            std::cout &lt;&lt; "hello, world!";
-            return 0;
-        }</code></pre>
+                <p>Le C++ a été créé par Bjarne Stroustrup à partir de 1979, comme une extension du langage C. Le traditionnel « hello, world! » est souvent le premier programme qu'on écrit : il permet de vérifier que le compilateur est bien installé et de découvrir la structure de base d'un programme.</p>
             </div>
             <div>
                 <h2>variables et types</h2>
-                <pre><code>                    
-        int age = 17;
-        double prix = 4.99;
-        char lettre = 'A';
-        bool actif = true;
-        std::string nom = "Julianne";
-
-        const int MAX = 100;</code></pre>
+                <p>Une variable est un espace en mémoire qui porte un nom et conserve une valeur. En C++, chaque variable a un type, comme un nombre entier, un nombre à virgule, un caractère ou une valeur vraie ou fausse. Ce typage permet de repérer plusieurs erreurs avant même de lancer le programme.</p>
             </div>
             <div>
                 <h2>conditions</h2>
-            <pre><code>        int note = 78;
-
-        if (note &gt;= 90) {
-            std::cout &lt;&lt; "excellent!";
-        } else if (note &gt;= 60) {
-            std::cout &lt;&lt; "réussi";
-        } else {
-            std::cout &lt;&lt; "à reprendre";
-        }</code></pre>
+                <p>Les conditions permettent au programme de prendre des décisions. Avec if, else if et else, il exécute différentes instructions selon la situation, par exemple pour déterminer si une note est suffisante pour réussir un cours.</p>
             </div>
             <div>
                 <h2>boucles</h2>
-                <pre><code>        for (int i = 1; i &lt;= 5; i++) {
-            std::cout &lt;&lt; i &lt;&lt; " ";
-        }
-
-        int n = 3;
-        while (n &gt; 0) {
-            std::cout &lt;&lt; n &lt;&lt; "...";
-            n--;
-        }</code></pre>
+                <p>Une boucle répète des instructions sans qu'on ait à les réécrire. La boucle for est pratique quand on connaît le nombre de répétitions, tandis que while continue tant qu'une condition reste vraie. Il faut toutefois s'assurer que la condition finira par devenir fausse, sinon la boucle tournera sans fin.</p>
             </div>
             <div>
                 <h2>fonctions</h2>
-                <pre><code>        int additionner(int a, int b) {
-            return a + b;
-        }
-
-        int main() {
-            int total = additionner(4, 6);
-            std::cout &lt;&lt; total;
-            return 0;
-        }</code></pre>
+                <p>Une fonction regroupe des instructions qui accomplissent une tâche précise. Elle peut recevoir des valeurs et retourner un résultat. On peut la réutiliser au besoin, ce qui rend le code plus clair et plus facile à corriger.</p>
             </div>
             <div>
                 <h2>tableaux et vecteurs</h2>
-                <pre><code>     #include &lt;vector&gt;
-
-        std::vector&lt;int&gt; notes = {85, 92, 78};
-        notes.push_back(100);
-
-        for (int n : notes) {
-            std::cout &lt;&lt; n &lt;&lt; " ";
-        }
-        std::cout &lt;&lt; notes.size();</code></pre>
+                <p>Les tableaux et les vecteurs rangent plusieurs valeurs de même type. Un tableau a une taille fixe, alors qu'un vecteur peut grandir ou rétrécir pendant l'exécution du programme. On accède à chaque élément grâce à sa position, appelée indice, qui commence à zéro.</p>
             </div>        
             <div>
                 <img src="../images/8198ea96800dbec67da2c46784a56a95.jpg" alt="cyberpunk cityscape">
