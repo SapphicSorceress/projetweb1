@@ -39,32 +39,83 @@
                 <li>> 9</li>
                 <li>> 0</li>
             </ul>
-            <p>010100110110000101101100011101010111010000100000010001100111001001100101011001000010000100100000001110100010100100100001</p>
+            <p>010100110110000101101100011101010111010000100000010001100111001001100101011001000010000100100000001110100010100100100001 ////////////</p>
         </div>
         <div id="article-section">
             <div>
-                <h2>titre 1</h2>
-                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ut laboriosam illo earum blanditiis aspernatur esse officiis laborum beatae? Nesciunt voluptas ab quod voluptate iusto sint. Molestias voluptate repellat neque distinctio?</p>
+                <h2>hello, world!</h2>
+                <pre><code>
+    #include &lt;iostream&gt;
+
+        int main() {
+            std::cout &lt;&lt; "hello, world!";
+            return 0;
+        }</code></pre>
             </div>
             <div>
-                <h2>titre 2</h2>
-                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ut laboriosam illo earum blanditiis aspernatur esse officiis laborum beatae? Nesciunt voluptas ab quod voluptate iusto sint. Molestias voluptate repellat neque distinctio?</p>
+                <h2>variables et types</h2>
+                <pre><code>                    
+        int age = 17;
+        double prix = 4.99;
+        char lettre = 'A';
+        bool actif = true;
+        std::string nom = "Julianne";
+
+        const int MAX = 100;</code></pre>
             </div>
             <div>
-                <h2>titre 3</h2>
-                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ut laboriosam illo earum blanditiis aspernatur esse officiis laborum beatae? Nesciunt voluptas ab quod voluptate iusto sint. Molestias voluptate repellat neque distinctio?</p>
+                <h2>conditions</h2>
+            <pre><code>        int note = 78;
+
+        if (note &gt;= 90) {
+            std::cout &lt;&lt; "excellent!";
+        } else if (note &gt;= 60) {
+            std::cout &lt;&lt; "réussi";
+        } else {
+            std::cout &lt;&lt; "à reprendre";
+        }</code></pre>
             </div>
             <div>
-                <h2>titre 4</h2>
-                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ut laboriosam illo earum blanditiis aspernatur esse officiis laborum beatae? Nesciunt voluptas ab quod voluptate iusto sint. Molestias voluptate repellat neque distinctio?</p>
+                <h2>boucles</h2>
+                <pre><code>        for (int i = 1; i &lt;= 5; i++) {
+            std::cout &lt;&lt; i &lt;&lt; " ";
+        }
+
+        int n = 3;
+        while (n &gt; 0) {
+            std::cout &lt;&lt; n &lt;&lt; "...";
+            n--;
+        }</code></pre>
             </div>
             <div>
-                <h2>titre 5</h2>
-                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ut laboriosam illo earum blanditiis aspernatur esse officiis laborum beatae? Nesciunt voluptas ab quod voluptate iusto sint. Molestias voluptate repellat neque distinctio?</p>
+                <h2>fonctions</h2>
+                <pre><code>        int additionner(int a, int b) {
+            return a + b;
+        }
+
+        int main() {
+            int total = additionner(4, 6);
+            std::cout &lt;&lt; total;
+            return 0;
+        }</code></pre>
             </div>
             <div>
-                <h2>titre 6</h2>
-                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ut laboriosam illo earum blanditiis aspernatur esse officiis laborum beatae? Nesciunt voluptas ab quod voluptate iusto sint. Molestias voluptate repellat neque distinctio?</p>
+                <h2>tableaux et vecteurs</h2>
+                <pre><code>     #include &lt;vector&gt;
+
+        std::vector&lt;int&gt; notes = {85, 92, 78};
+        notes.push_back(100);
+
+        for (int n : notes) {
+            std::cout &lt;&lt; n &lt;&lt; " ";
+        }
+        std::cout &lt;&lt; notes.size();</code></pre>
+            </div>        
+            <div>
+                <img src="../images/8198ea96800dbec67da2c46784a56a95.jpg" alt="cyberpunk cityscape">
+            </div>
+            <div>
+                <img src="../images/photo-1601042879364-f3947d3f9c16-scaled.jpg" alt="cyberpunk road">
             </div>
         </div>        
     </section>
