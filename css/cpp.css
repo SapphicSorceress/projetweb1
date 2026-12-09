@@ -22,7 +22,7 @@ html {
     font-family: "Google Sans Code", monospace;
 }
 
-#main-container {
+#container {
     display: flex;
     justify-content: space-between;
     border-bottom: 0.3rem solid var(--third-color);
@@ -79,7 +79,7 @@ nav {
     }
 }
 
-#main-content {    
+main {    
     display: flex;
     gap: clamp(1rem, 4vw, 4rem);
 }
@@ -122,8 +122,8 @@ nav {
 #article-section {
     flex: 1;
     min-width: 0;
-    max-width: 70rem;
-    margin: 3rem auto;
+    max-width: 80rem;
+    margin: auto;
     display: grid;
     grid-template-columns: 1fr 1fr;
     grid-auto-rows: 1fr;
@@ -199,6 +199,7 @@ footer {
     p {
         font-size: 0.8rem;
         text-align: center;
+        color: var(--fifth-color);
     }
 
     a {
@@ -212,6 +213,10 @@ footer {
     }
 }
 
+#copyright {
+    align-items: center;
+}
+
 #resources {
     text-align: right;
 }
@@ -219,7 +224,15 @@ footer {
 @media (max-width: 767px) {
     #aside { display: none; }
     #main-content { flex-direction: column; margin-left: 2rem; margin-right: 2rem; }
-    #article-section { grid-template-columns: minmax(0, 1fr); grid-auto-rows: auto; }
+    #article-section { 
+        grid-template-columns: minmax(0, 1fr); 
+        grid-auto-rows: auto;
+        margin: 2rem;
+    }
+
+    pre, code {
+        font-size: 0.8rem;
+    }
 
     #main-container {
         flex-direction: column;
