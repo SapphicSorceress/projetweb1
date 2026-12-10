@@ -263,7 +263,8 @@ strong {
 
 #return-to-top {
     text-align: center;
-    margin: 4rem;
+    margin-top: 4rem;
+    margin-bottom: 2rem;
 
     a {
         text-decoration: none;
@@ -293,14 +294,48 @@ strong {
 }
 
 footer {
-    margin-bottom: 2.8rem;
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+    padding: 1rem;
+    margin-bottom: 1rem;
+    background-color: var(--sixth-color);
+    text-align: center;
+    animation: slide-in-y 2s;
+
+    div {
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 0.3rem;
+    }
+
+    h3 {
+        color: var(--fifth-color);
+    }
 
     p {
-        font-size: 0.8rem;
-        color: var(--second-color);
-        text-align: center;
-        letter-spacing: 0.2rem;
+        color: var(--fifth-color);
     }
+
+    a {
+        color: var(--third-color);
+        border-radius: 0.5rem;
+        padding: 0.3rem;
+
+        &:hover {
+            background-color: var(--third-color);
+            color: var(--first-color);
+            border-radius: 0.5rem;
+        }
+    }
+}
+
+#navigation {
+    display: flex;
+    flex-direction: row;
+    gap: 1vw;
 }
 
 @media (max-width: 767px) {
