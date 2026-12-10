@@ -213,13 +213,45 @@ main {
 }
 
 footer {
-    border-top: 5px solid var(--third-color);
+    display: flex;
+    gap: 1rem;
+    margin-top: auto;
+    align-items: center;
+    padding: 1rem;
     background-color: var(--second-color);
-    padding: 2rem;
+    border-top: 5px solid var(--third-color); 
     text-align: center;
-    animation: slide-in-y 2.75s;
+    animation: slide-in-y 2s;
 
-    p {
-        color: var(--third-color);
+    div {
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 0.3rem;
     }
+
+    h3 {
+        color: var(--fourth-color);
+    }
+
+    p{
+        color: var(--fourth-color);
+    }
+
+    a {
+        color: var(--third-color);
+        padding: 0.2rem;
+
+        &:hover {
+            background-color: var(--third-color);
+            color: var(--second-color);
+        }
+    }
+}
+
+#navigation {
+    display: flex;
+    flex-direction: row;
+    gap: 1vw;
 }
