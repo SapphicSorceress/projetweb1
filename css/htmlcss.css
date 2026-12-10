@@ -105,7 +105,7 @@ main {
     gap: 5vw;
 
     .content {
-        font-family: "Tahoma", "MS Sans Serif", sans-serif;
+        font-family: 'Courier New', Courier, monospace;
         color: var(--white);
         font-size: clamp(1rem, 1vw, 2rem);
         background-image: url("../images/gritty_brick_red.jpg");
