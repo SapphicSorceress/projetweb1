@@ -149,25 +149,6 @@ main {
         background-color: var(--sixth-color);
         border-radius: 0.6vw;
     }
-
-    a {
-        text-decoration: none;
-        background-color: var(--fifth-color);
-        width: fit-content;
-        text-align: center;
-        margin: 0 auto;
-        padding: 0.6vw;
-        color: var(--third-color);
-        border: 0.3vw solid var(--fourth-color);
-        grid-column-start: 1;
-        grid-column-end: 4;
-        border-radius: 0.6vw;
-        font-size: 1.2vw;
-
-        &:hover {
-            background-color: var(--fourth-color);
-        }
-    }
 }
 
 #article1 {
@@ -192,10 +173,6 @@ main {
 
 #article6 {
     animation: slide-in-y 2.25s;
-}
-
-#return-button {
-    animation: slide-in-y 2.5s;
 }
 
 @keyframes slide-in-y {
