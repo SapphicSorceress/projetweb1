@@ -3,7 +3,7 @@
 Site web de plusieurs pages réalisé dans le cadre du cours **C23-Web 1** (HTML et CSS).
 
 > **Sujet du site :** Les différents langages de programmation <br>
-> **Site déployé :** _lien GitHub Pages à ajouter_
+> **Site déployé :** https://sapphicsorceress.github.io/projetweb1/
 
 ## Objectif
 
@@ -25,4 +25,4 @@ Mettre en pratique les notions vues pendant la session en créant un site d'**au
 
 - Utilisation de Claude pour la génération des exigences du README.
 - Utilisation de Claude pour la génération des textes sur la page principale.
-- Utilisation de Claude pour les textes (contenu seulement) des pages de java, cpp, python et html/css.
+- Utilisation de Claude pour les textes (contenu seulement) des pages de cpp et python.
