@@ -4,10 +4,6 @@
     box-sizing: border-box;
 }
 
-@view-transition {
-  navigation: auto;
-}
-
 :root {
   --first-color: #1e2933;
   --second-color: #e4e4e4;
