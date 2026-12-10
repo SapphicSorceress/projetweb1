@@ -1,6 +1,6 @@
 * {
-    margin: 0px;
-    padding: 0px;
+    margin: 0;
+    padding: 0;
     box-sizing: border-box;
 }
 
@@ -31,18 +31,19 @@ body {
 
 header {
     background-color: var(--second-color);
-    display: flex;
+    display: grid;
+    grid-template-columns: auto auto;
     justify-content: space-between;
-    padding: 2rem;
+    padding: 2vw;
 }
 
 #main-title {
     --titlechar: 36;
     color: var(--third-color);
     overflow: hidden;
-    border-right: 0.15em solid var(--fourth-color);
+    border-right: 0.4vw solid var(--fourth-color);
     white-space: nowrap;
-    font-size: 2.5rem;
+    font-size: 2.8vw;
     animation: typing 2s steps(var(--titlechar), end), blink-cursor 0.75s step-end infinite;
 }
 
@@ -57,20 +58,22 @@ header {
 }
 
 nav {
-    display: flex;
-    gap: 3rem;
+    display: grid;
+    grid-auto-flow: column;
+    justify-content: start;
     align-items: center;
+    gap: 1.5vw;
     animation: slide-in-x 1s;
     overflow-x: hidden;
 
     a {
         text-decoration: none;
         color: var(--third-color);
-        font-size: 1.4rem;
-        border: 0.28rem solid var(--fourth-color);
-        padding: 0.55rem;
+        font-size: 1.5vw;
+        border: 0.3vw solid var(--fourth-color);
+        padding: 0.6vw;
         background-color: var(--fifth-color);
-        border-radius: 0.3rem;
+        border-radius: 0.3vw;
 
         &:hover {
             background-color: var(--sixth-color);
@@ -84,13 +87,13 @@ nav {
     height: 50vh;
     overflow:hidden;
     position: relative;
-    border-top: 5px solid var(--third-color);
-    border-bottom: 5px solid var(--third-color);
+    border-top: 0.3vw solid var(--third-color);
+    border-bottom: 0.3vw solid var(--third-color);
 
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    align-content: center;
+    justify-items: center;
 
     img {
         position: absolute;
@@ -103,17 +106,17 @@ nav {
     }
 
     h2 {
-        font-size: clamp(3rem, 20vw, 12rem);
+        font-size: 10vw;
         color: var(--third-color);
-        text-shadow: 0.3rem 0.3rem 0.3rem var(--second-color);        
+        text-shadow: 0.3vw 0.3vw 0.3vw var(--second-color);        
     }
 
     p {
-        font-size: clamp(1rem, 2vw, 3rem);
+        font-size: 2vw;
         color: var(--third-color);
-        margin-top: 2rem;
+        margin-top: 2.2vw;
         font-weight: bold;
-        text-shadow: 0.2rem 0.2rem 0.3rem var(--second-color);
+        text-shadow: 0.2vw 0.2vw 0.3vw var(--second-color);
     }
 }
 
@@ -124,27 +127,27 @@ main {
 }
 
 #main-container {
-    padding: 3rem;
+    padding: 3.3vw;
     display: grid;
     grid-template-columns: 1fr 1fr 1fr;
-    gap: 3rem;    
+    gap: 3.3vw;    
 
     h3 {
-        font-size: 3rem;
+        font-size: 2.5vw;
         background-color: var(--fifth-color);
         color: var(--third-color);
         text-align: center;
-        padding: 0.55rem;
-        border-radius: 0.55rem;
+        padding: 0.5vw;
+        border-radius: 0.61vw;
     }
 
     p {
         color: var(--first-color);
-        font-size: 1.5rem;
+        font-size: 1.1vw;
         text-align: justify;
-        padding: 2rem;
+        padding: 1.5vw;
         background-color: var(--sixth-color);
-        border-radius: 0.55rem;
+        border-radius: 0.6vw;
     }
 
     a {
@@ -153,12 +156,13 @@ main {
         width: fit-content;
         text-align: center;
         margin: 0 auto;
-        padding: 0.55rem;
+        padding: 0.6vw;
         color: var(--third-color);
-        border: 0.28rem solid var(--fourth-color);
+        border: 0.3vw solid var(--fourth-color);
         grid-column-start: 1;
         grid-column-end: 4;
-        border-radius: 0.55rem;
+        border-radius: 0.6vw;
+        font-size: 1.2vw;
 
         &:hover {
             background-color: var(--fourth-color);
@@ -196,7 +200,7 @@ main {
 
 @keyframes slide-in-y {
     from {
-        transform: translateY(50rem);
+        transform: translateY(100vh);
     }
     to {
         transform: translateY(0);
@@ -205,7 +209,7 @@ main {
 
 @keyframes slide-in-x {
     from {
-        transform: translateX(50rem);
+        transform: translateX(100vw);
     }
     to {
         transform: translateX(0);
@@ -213,22 +217,22 @@ main {
 }
 
 footer {
-    display: flex;
-    gap: 1rem;
+    display: grid;
+    grid-auto-flow: column;
+    grid-auto-columns: 1fr;
+    gap: 1.1vw;
     margin-top: auto;
     align-items: center;
-    padding: 1rem;
+    padding: 1.1vw;
     background-color: var(--second-color);
-    border-top: 5px solid var(--third-color); 
+    border-top: 0.3vw solid var(--third-color); 
     text-align: center;
     animation: slide-in-y 2s;
 
     div {
-        flex: 1;
-        display: flex;
-        flex-direction: column;
-        align-items: center;
-        gap: 0.3rem;
+        display: grid;
+        place-items: center;
+        gap: 0.3vw;
     }
 
     h3 {
@@ -241,7 +245,7 @@ footer {
 
     a {
         color: var(--third-color);
-        padding: 0.2rem;
+        padding: 0.2vw;
 
         &:hover {
             background-color: var(--third-color);
@@ -251,7 +255,8 @@ footer {
 }
 
 #navigation {
-    display: flex;
-    flex-direction: row;
+    display: grid;
+    grid-auto-flow: column;
+    justify-content: start;
     gap: 1vw;
 }
