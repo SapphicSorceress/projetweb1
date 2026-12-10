@@ -344,6 +344,10 @@ footer {
         margin-right: 1.5rem; 
     }
 
+    footer {
+        flex-direction: column;
+    }
+
     #hero-section { display: none; }
     #button-grid { grid-template-columns: 1fr 1fr; }
 
