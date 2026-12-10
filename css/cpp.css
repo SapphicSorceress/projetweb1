@@ -172,42 +172,42 @@ aside {
 }
 
 footer {
-    display: flex;
-    justify-content: space-between;
+    display: grid;
+    grid-auto-flow: column;
+    grid-auto-columns: 1fr;
+    gap: 1.1vw;
+    margin-top: auto;
     align-items: center;
-    padding: 1rem;
-    gap: 3rem;
-    border-top: 0.3rem solid var(--third-color);
-    color: var(--second-color);
+    padding: 1.1vw;
+    border-top: 0.3vw solid var(--third-color); 
+    text-align: center;
 
     div {
-        display: flex;
-        flex-direction: column;
-    }
-    
-    h3 {
-        color: var(--fifth-color);
-        font-size: 1rem;
+        display: grid;
+        place-items: center;
+        gap: 0.3vw;
     }
 
-    ol {
-        padding-left: 1.5rem;
-        font-size: 0.85rem;
+    h3 {
+        color: var(--second-color);
     }
 
     p {
-        font-size: 0.8rem;
-        text-align: center;
+        color: var(--second-color);
+    }
+
+    ol {
         color: var(--fifth-color);
+        text-align: left;
     }
 
     a {
-        color: var(--second-color);
-        font-size: 0.85rem;
-        text-decoration: none;
+        color: var(--fifth-color);
+        padding: 0.2vw;
 
         &:hover {
-            background-color: var(--fifth-color);
+            background-color: var(--third-color);
+            color: var(--second-color);
         }
     }
 }
