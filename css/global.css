@@ -339,13 +339,22 @@ footer {
 }
 
 @media (max-width: 767px) {
-    main { margin-left: 1.5rem; margin-right: 1.5rem; }
+    main { 
+        margin-left: 1.5rem; 
+        margin-right: 1.5rem; 
+    }
+
     #hero-section { display: none; }
     #button-grid { grid-template-columns: 1fr 1fr; }
+
     header { flex-direction: column; }
 }
 
 @media (min-width: 768px) and (max-width: 1199px) {
-    main { margin-left: 5rem; margin-right: 5rem; }
+    main { 
+        margin-left: 5rem; 
+        margin-right: 5rem; 
+    }
+    
     #button-grid { grid-template-columns: repeat(4, 1fr); }
 }

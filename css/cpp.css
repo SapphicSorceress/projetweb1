@@ -221,6 +221,7 @@ footer {
 
 @media (max-width: 767px) {
     aside { display: none; }
+    
     main { 
         flex-direction: column; 
         margin-left: 2rem; 
