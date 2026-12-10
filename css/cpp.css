@@ -123,7 +123,6 @@ aside {
 
             &:hover {
                 background-color: var(--fifth-color);
-                cursor: pointer;
             }
         }
     }
